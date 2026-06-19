@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Conversation Timestamps",
+  "version": "1.4",
+  "description": "See when every message in a ChatGPT or Claude conversation was actually sent, on a timeline, with response gaps and one-click export to CSV, Markdown or JSON. Runs locally, nothing is uploaded.",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://claude.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Show conversation timestamps",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
